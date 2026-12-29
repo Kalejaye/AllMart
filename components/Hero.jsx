@@ -37,7 +37,7 @@ const Hero = () => {
           </p>
 
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-            <Link href="/store" className="rounded-full bg-black px-6 py-3 text-center font-semibold text-white hover:bg-orange-600">
+            <Link href="/login" className="rounded-full bg-black px-6 py-3 text-center font-semibold text-white hover:bg-orange-600">
               Shop Now
             </Link>
             <Link href="/contact" className="rounded-full bg-black px-6 py-3 text-center font-semibold text-white hover:bg-orange-600">
