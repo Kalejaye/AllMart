@@ -1,3 +1,5 @@
+import Button from "./button";
+
 const Contact = () => {
   return (
     <main className="flex-1 bg-orange-50 px-4 py-12 sm:px-8">
@@ -113,13 +115,13 @@ const Contact = () => {
               />
             </div>
 
-            <button
+            <Button
               type="submit"
               disabled
               className="rounded-full bg-orange-800 px-6 py-3 font-semibold text-white opacity-60"
             >
               Send
-            </button>
+            </Button>
            
           </form>
         </section>

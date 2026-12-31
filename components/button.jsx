@@ -1,7 +1,12 @@
-const Button = ({ label, className, onClick }) => {
+const Button = ({
+  label,
+  children,
+  className = "rounded-full px-6 py-2",
+  ...props
+}) => {
   return (
-    <button className={`${className} rounded-full py-2 px-6`} onClick={onClick}>
-      {label}
+    <button className={className} {...props}>
+      {children ?? label}
     </button>
   );
 };

@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import Button from "../../../components/button";
 
 export default function LoginPage() {
   const [email, setEmail] = useState("");
@@ -43,12 +44,12 @@ export default function LoginPage() {
 
         {error && <p className="mt-3 text-sm text-red-600">{error}</p>}
 
-        <button
+        <Button
           type="submit"
           className="mt-6 w-full rounded-full bg-orange-950 px-6 py-3 font-semibold text-white hover:bg-orange-700"
         >
           Sign in
-        </button>
+        </Button>
       </form>
     </main>
   );

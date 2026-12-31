@@ -1,14 +1,21 @@
-import React from 'react'
+"use client";
+
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 
 const Navbar = () => {
+    const pathname = usePathname()
 
     const navLinks = [
         { name: 'Home', href: '/' },
         { name: 'Store', href: '/store' },
         { name: 'Contact Us', href: '/contact' },
     ];
-  
+
+    if (pathname === '/store' || pathname.startsWith('/store/')) {
+        return null;
+    }
+
     return (
       <header className="sticky top-0 z-50 py-3 px-3 bg-orange-950 text-white">
         <div className="mx-auto max-w-7xl flex  items-center justify-between  gap-48">

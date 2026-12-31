@@ -1,3 +1,8 @@
+import headphonesImage from "../Images/Headphones-unsplash.jpg";
+import televisionImage from "../Images/Television-unsplash.jpg";
+import sneakersImage from "../Images/sneakers-unsplash.jpg";
+import hoodieImage from "../Images/hoodie-unsplash.jpg";
+
 export const categories = [
   { id: "c1", name: "All"},
   { id: "c2", name: "Electronics"},
@@ -15,8 +20,8 @@ export const vendors = [
     image: "/images/vendors/tech-haven.jpg",
     description: "Premium gadgets and electronics.",
     products: [
-      { id: "p1", name: "Wireless Noise-Cancelling Headphones", price: 150000, image: "/images/products/headphones.jpg", description: "Industry leading noise cancellation." },
-      { id: "p2", name: "4K Ultra HD Smart TV", price: 450000, image: "/images/products/tv.jpg", description: "55-inch smart display with HDR." }
+      { id: "p1", name: "Wireless Noise-Cancelling Headphones", price: 150000, image: headphonesImage, description: "Industry leading noise cancellation." },
+      { id: "p2", name: "4K Ultra HD Smart TV", price: 450000, image: televisionImage, description: "55-inch smart display with HDR." }
     ]
   },
   {
@@ -27,8 +32,8 @@ export const vendors = [
     image: "/images/vendors/urban-kicks.jpg",
     description: "Latest sneakers and streetwear.",
     products: [
-      { id: "p3", name: "Classic High-Top Sneakers", price: 45000, image: "/images/products/sneakers.jpg", description: "Durable and stylish everyday wear." },
-      { id: "p4", name: "Graphic Cotton Hoodie", price: 25000, image: "/images/products/hoodie.jpg", description: "100% organic cotton, oversized fit." }
+      { id: "p3", name: "Classic High-Top Sneakers", price: 45000, image: sneakersImage, description: "Durable and stylish everyday wear." },
+      { id: "p4", name: "Graphic Cotton Hoodie", price: 25000, image: hoodieImage, description: "100% organic cotton, oversized fit." }
     ]
   }
 ];
